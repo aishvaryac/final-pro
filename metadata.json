@@ -1,0 +1,6 @@
+{
+  "name": "SPARK Desk",
+  "description": "Smart Campus Grievance & Resolution Management System — Speak Up, Get Help, See the Change.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

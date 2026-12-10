@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+data/
+dev-dist/
+.aistudio/
+spark-desk-wapt-upgrade.zip
+.DS_Store
+*.log
+.env*
+!.env.example
